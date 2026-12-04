@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0006-zigzag-conversion) |
 | [0242-valid-anagram](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
 ## Sliding Window
 |  |
 | ------- |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -163,4 +167,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Bharathitamilvel27/Leetcode-Practice/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
